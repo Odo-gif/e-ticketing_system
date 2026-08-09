@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gate Scanner PRO</title>
+<style>
+body{margin:0;background:#000;color:#fff;font-family:Arial;text-align:center}
+#v{width:100%;height:50vh;background:#111;border-bottom:3px solid #0f0;object-fit:cover}
+#r{padding:30px;font-size:28px;font-weight:bold;min-height:150px;display:flex;align-items:center;justify-content:center}
+.valid{background:#00C853} .used{background:#FF6D00} .invalid{background:#D50000} .checking{background:#2962FF}
+h1{margin:10px;font-size:24px}
+small{font-size:14px}
+</style>
+</head>
+<body>
+<h1>🎟️ GATE SCANNER</h1>
+<video id="v" autoplay playsinline></video>
+<div id="r" onclick="scan()">TAP HERE TO SCAN<br><small>Camera will turn on</small></div>
+
+<script>
+// YOUR LAPTOP IP
+const API_URL = "http://192.168.1.10/e-ticketing_system/admin/verify_ticket.php";
+
+// Turn on camera
+navigator.mediaDevices.getUserMedia({video:{facingMode:"environment"}})
+.then(s=>{ v.srcObject=s; })
+.catch(e=>{ r.innerText="Camera Blocked. Tap 3 dots > Settings > Site Settings > Camera > Allow"; });
+
+async function scan(){
+  let data = prompt("STEP 1: Scan QR with another app and COPY\nSTEP 2: PASTE here:");
+  if(!data) return;
+  
+  r.className="checking"; r.innerText="Checking...";
+  
+  try{
+    let res = await fetch(API_URL + "?data=" + encodeURIComponent(data));
+    let json = await res.json();
+
+    if(json.status=='valid'){
+      r.className='valid'; 
+      r.innerHTML="✅ VALID TICKET<br><b>"+json.name+"</b><br>"+json.event+"<br>Qty: "+json.qty;
+    }
+    else if(json.status=='used'){
+      r.className='used'; 
+      r.innerHTML="⚠️ ALREADY USED<br><b>"+json.name+"</b><br>Time: "+json.used_at;
+    }
+    else{
+      r.className='invalid'; 
+      r.innerHTML="❌ "+json.message;
+    }
+  }catch(e){
+    r.className='invalid'; r.innerHTML="❌ Server Error<br>Check WiFi + XAMPP + IP";
+  }
+
+  setTimeout(()=>{r.className=""; r.innerHTML="TAP HERE TO SCAN<br><small>Ready for next</small>"}, 4000);
+}
+</script>
+</body>
+</html>

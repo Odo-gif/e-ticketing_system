@@ -1,0 +1,136 @@
+2026-07-25 22:36:24: <br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\frame_5.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_0\mask_37_0.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_1\mask_37_1.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_2\mask_37_2.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_3\mask_37_3.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_4\mask_37_4.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_5\mask_37_5.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_6\mask_37_6.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_7\mask_37_7.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+2026-07-25 23:00:02: <br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\frame_5.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_0\mask_37_0.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_1\mask_37_1.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_2\mask_37_2.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_3\mask_37_3.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_4\mask_37_4.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_5\mask_37_5.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_6\mask_37_6.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_7\mask_37_7.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+2026-07-25 23:15:18: <br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\frame_5.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_0\mask_37_0.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_1\mask_37_1.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_2\mask_37_2.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_3\mask_37_3.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_4\mask_37_4.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_5\mask_37_5.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_6\mask_37_6.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_7\mask_37_7.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+2026-07-26 01:23:24: <br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\frame_5.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrspec.php</b> on line <b>568</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_0\mask_37_0.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_1\mask_37_1.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_2\mask_37_2.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_3\mask_37_3.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_4\mask_37_4.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_5\mask_37_5.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_6\mask_37_6.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
+<br />
+<b>Warning</b>:  mkdir(): No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>154</b><br />
+<br />
+<b>Warning</b>:  file_put_contents(C:\xampp\htdocs\e-ticketing_system\customer\cache\mask_7\mask_37_7.dat): Failed to open stream: No such file or directory in <b>C:\xampp\htdocs\e-ticketing_system\customer\qrmask.php</b> on line <b>155</b><br />
